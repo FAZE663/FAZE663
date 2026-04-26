@@ -39,28 +39,18 @@
 
 ## 📂 Projects
 
-### 🏠 Household Services Application
+### 🏥 Hospital Management System
 
-* Multi-role platform (Admin, Professional, Customer)
-* Built with Flask, Jinja2, SQLite
-* Focus on real-world service workflows
-
-### 🧠 Quiz Master
-
-* Multi-user exam prep system
-* Admin + User dashboards
-* Moving toward Vue-based frontend
+* Developed a web-based system to manage hospital workflows
+* Handles patient records, appointments, and basic administration
+* Built using Flask, SQLite, and Bootstrap
+* Focused on backend logic and structured data handling
 
 ### 🎮 Magic Garden Keeper
 
 * 2D Unity game with **motion-based controls**
 * Uses IMU sensors + WebSocket communication
 * Custom gesture detection (tilt, shake, circular motion)
-
-### 🚗 Vehicle Parking App (V2)
-
-* Full-stack system with Flask APIs + Vue frontend
-* Redis caching + Celery for async tasks
 
 ---
 
